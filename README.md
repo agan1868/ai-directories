@@ -81,6 +81,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 - [AI Journey] (https://aijourney.so) - offers expert reviews and insights on AI tools to help individuals and businesses succeed by leveraging the best AI technology.
 - [AiToolz](https://aitoolz.net)Find useful AI tools.
 - [AI Toolz Dir](https://www.aitoolzdir.com) - Submit your AI Tool to aitoolzdir and get a DR 27 Backlink for free
+- [AI ToolS coop](https://aitoolscoop.com) - A curated directory to discover and compare the best AI tools across all categories.
 - [AI Parabellum](https://aiparabellum.com) - Find Tomorrow's AI Tools Today
 - [AI Agent Store](https://aiagentstore.ai) - Find AI Agents and AI Agent building tools or list your own Agent.
 - [AI Agents Base](https://aiagentsbase.com) - Your All-in-One AI Agents Directory
